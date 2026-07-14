@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>C 示例项目注解</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%23e8f3ef'/%3E%3Cpath d='M4 5h8M4 8h8M4 11h5' stroke='%232f6b5f' stroke-width='1.4' stroke-linecap='round'/%3E%3C/svg%3E">
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <div class="shell">
+      <aside class="sidebar" aria-label="源码文件导航">
+        <div class="brand">
+          <p class="eyebrow">Project Box</p>
+          <h1>C 示例项目注解</h1>
+          <p>面向 Go 使用者的 C 语法、指针、标准库和算法旁注。</p>
+        </div>
+
+        <label class="search">
+          <span>查找文件或主题</span>
+          <input id="file-search" type="search" placeholder="socket / sqlite / SHA / 指针">
+        </label>
+
+        <nav id="file-list" class="file-list"></nav>
+      </aside>
+
+      <main class="content">
+        <section class="toolbar">
+          <button id="overview-button" type="button">总览</button>
+          <div class="toolbar-meta" id="coverage-meta"></div>
+        </section>
+
+        <section id="overview" class="overview"></section>
+        <section id="reader" class="reader" hidden>
+          <header class="file-header">
+            <div>
+              <p class="eyebrow" id="file-project"></p>
+              <h2 id="file-title"></h2>
+              <p id="file-summary"></p>
+            </div>
+            <div class="file-tags" id="file-tags"></div>
+          </header>
+          <div id="blocks" class="blocks"></div>
+        </section>
+      </main>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

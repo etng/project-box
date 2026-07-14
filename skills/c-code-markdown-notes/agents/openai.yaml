@@ -1,0 +1,4 @@
+interface:
+  display_name: "C Code Markdown Notes"
+  short_description: "Markdown notes for C source code"
+  default_prompt: "Create a Markdown annotation note for this C source file, with focused code snippets, concise explanations, Mermaid diagrams for tricky flows, and a final code review."
